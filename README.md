@@ -74,4 +74,4 @@
 - 对 `Occupation` 做频次编码或分组，降低高基数类别影响。
 - 增加模型对比与调参：逻辑回归、随机森林、XGBoost、LightGBM；使用 `GridSearchCV` / `RandomizedSearchCV` 继续调参。
 - 增加 SHAP / permutation importance 可解释性分析，并保存最优 Pipeline。
-具体代码链接：https://qinghuan123-wq.github.io/ml-sleep-disorder-diagnosis/sleep.html
+-具体代码链接：https://qinghuan123-wq.github.io/ml-sleep-disorder-diagnosis/sleep.html
